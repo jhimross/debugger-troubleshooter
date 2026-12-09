@@ -195,7 +195,7 @@ class DBGTBL_Troubleshoot_Mode
 					<div class="debug-troubleshooter-card">
 						<h3><?php esc_html_e('Simulate Plugin Deactivation', 'debugger-troubleshooter'); ?></h3>
 						<p class="description">
-							<?php esc_html_e('Check plugins to simulate deactivating them for your session. Unchecked plugins will remain active.', 'debugger-troubleshooter'); ?>
+							<?php esc_html_e('Uncheck plugins to simulate deactivating them for your session. Checked plugins stay active.', 'debugger-troubleshooter'); ?>
 						</p>
 						<?php
 						$plugins = get_plugins();
@@ -288,7 +288,7 @@ class DBGTBL_Troubleshoot_Mode
 			foreach (wp_unslash($_POST['plugins']) as $plugin_file) {
 				if (is_string($plugin_file)) {
 					$plugin_file = sanitize_text_field($plugin_file);
-					if (isset($all_plugins[$plugin_file])) {
+					if (isset($all_plugins[$plugin_file]) && !in_array($plugin_file, $selected_plugins, true)) {
 						$selected_plugins[] = $plugin_file;
 					}
 				}

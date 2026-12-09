@@ -532,7 +532,7 @@ jQuery(document).ready(function ($) {
         }
 
         // Check plugins based on troubleshooting state
-        $('.plugin-list input[type="checkbox"]').each(function () {
+        $('input[name="troubleshoot_plugins[]"]').each(function () {
             var $checkbox = $(this);
             var pluginFile = $checkbox.val();
 
@@ -561,7 +561,7 @@ jQuery(document).ready(function ($) {
 
         var selectedTheme = $('#troubleshoot-theme-select').val();
         var selectedPlugins = [];
-        $('.plugin-list input[type="checkbox"]:checked').each(function () {
+        $('input[name="troubleshoot_plugins[]"]:checked').each(function () {
             selectedPlugins.push($(this).val());
         });
 

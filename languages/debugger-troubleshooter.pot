@@ -1,727 +1,1281 @@
 # Copyright (C) 2026 Jhimross
-# This file is distributed under the same license as the Debugger & Troubleshooter package.
+# This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Debugger & Troubleshooter 1.5.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/debugger-troubleshooter\n"
-"POT-Creation-Date: 2026-09-16+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: opencode\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T02:58:38+00:00\n"
+"Project-Id-Version: Debugger & Troubleshooter 1.6.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/debugger-troubleshooter\n"
 "X-Domain: debugger-troubleshooter\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: debug-troubleshooter.php:1618
-msgid " (Current Server PHP)"
-msgstr ""
-
-#: debug-troubleshooter.php:1058
-msgid "-- Select a User --"
-msgstr ""
-
-#: debug-troubleshooter.php:1398
-msgid "1. Select Essential Plugins to Keep Active"
-msgstr ""
-
-#: debug-troubleshooter.php:1511
-msgid "Abort Check and Restore All Plugins"
-msgstr ""
-
-#: debug-troubleshooter.php:1484
-msgid "Active Group"
-msgstr ""
-
-#: debug-troubleshooter.php:451
-msgid "Active Plugins:"
-msgstr ""
-
-#: debug-troubleshooter.php:427
-msgid "Active Theme:"
-msgstr ""
-
-#: debug-troubleshooter.php:1478
-msgid "Active suspects:"
-msgstr ""
-
-#: debug-troubleshooter.php:291
-msgid "Apply Troubleshooting Changes"
-msgstr ""
-
-#: debug-troubleshooter.php:293
-msgid "Applying changes will refresh the page to reflect your simulated theme and plugin states."
-msgstr ""
-
-#: debug-troubleshooter.php:1111
-msgid "Are you sure you want to exit User Simulation?"
-msgstr ""
-
-#: debug-troubleshooter.php:1551
-msgid "Author:"
-msgstr ""
-
-#: debug-troubleshooter.php:395
-msgid "Cancel"
-msgstr ""
-
-#: debug-troubleshooter.php:1386
-msgid "Check Active - Step %d"
-msgstr ""
-
-#: debug-troubleshooter.php:255
-msgid "Check plugins to simulate deactivating them for your session. Unchecked plugins will remain active."
-msgstr ""
-
-#: debug-troubleshooter.php:328
-msgid "Clear Log"
-msgstr ""
-
-#: debug-troubleshooter.php:1090
-msgid "Click to return to your original user account"
-msgstr ""
-
-#: debug-troubleshooter.php:1563
-msgid "Close Check (Keep Enabled)"
-msgstr ""
-
-#: debug-troubleshooter.php:1648
-msgid "Compatible"
-msgstr ""
-
-#: debug-troubleshooter.php:397
-msgid "Confirm"
-msgstr ""
-
-#: debug-troubleshooter.php:201
-msgid "Conflict Checker"
-msgstr ""
-
-#: debug-troubleshooter.php:1384
-msgid "Conflict Checker (Binary Troubleshooter)"
-msgstr ""
-
-#: debug-troubleshooter.php:1524
-msgid "Conflict Found! Culprit Identified"
-msgstr ""
-
-#: debug-troubleshooter.php:1928
-msgid "Conflict check reset. Site returned to original settings."
-msgstr ""
-
-#: debug-troubleshooter.php:1763
-msgid "Conflict check started! Page will reload to apply deactivations."
-msgstr ""
-
-#: debug-troubleshooter.php:179
-msgid "Copied!"
-msgstr ""
-
-#: debug-troubleshooter.php:178 debug-troubleshooter.php:212
-msgid "Copy to Clipboard"
-msgstr ""
-
-#: debug-troubleshooter.php:769
-msgid "Could not clear the debug log."
-msgstr ""
-
-#: debug-troubleshooter.php:1829
-msgid "Could not isolate the culprit plugin."
-msgstr ""
-
-#: debug-troubleshooter.php:1815
-msgid "Culprit plugin identified successfully!"
-msgstr ""
-
-#: debug-troubleshooter.php:2208
-msgid "Curly brace offset access is removed in PHP 8.0."
-msgstr ""
-
-#: debug-troubleshooter.php:1476
-msgid "Current Suspect Summary:"
-msgstr ""
-
-#: debug-troubleshooter.php:500
-msgid "DB Charset:"
-msgstr ""
-
-#: debug-troubleshooter.php:501
-msgid "DB Collate:"
-msgstr ""
-
-#: debug-troubleshooter.php:499
-msgid "DB Host:"
-msgstr ""
-
-#: debug-troubleshooter.php:498
-msgid "DB Name:"
-msgstr ""
-
-#: debug-troubleshooter.php:493
-msgid "Database Engine:"
-msgstr ""
-
-#: debug-troubleshooter.php:491
-msgid "Database Information"
-msgstr ""
-
-#: debug-troubleshooter.php:1559
-msgid "Deactivate Plugin Globally"
-msgstr ""
-
-#: debug-troubleshooter.php:1496
-msgid "Deactivated Group"
-msgstr ""
-
-#: debug-troubleshooter.php:1479
-msgid "Deactivated suspects:"
-msgstr ""
-
-#: debug-troubleshooter.php:326
-msgid "Debug Log Viewer"
-msgstr ""
-
-#: debug-troubleshooter.php:767
-msgid "Debug log cleared successfully."
-msgstr ""
-
-#: debug-troubleshooter.php:772
-msgid "Debug log does not exist."
-msgstr ""
-
-#: debug-troubleshooter.php:764
-msgid "Debug log is not writable."
-msgstr ""
-
-#: debug-troubleshooter.php:139 debug-troubleshooter.php:140 debug-troubleshooter.php:195
+#. Plugin Name of the plugin
+#: debug-troubleshooter.php:3
+#: debug-troubleshooter.php:134
+#: debug-troubleshooter.php:135
+#: debug-troubleshooter.php:222
 msgid "Debugger & Troubleshooter"
 msgstr ""
 
-#: debug-troubleshooter.php:551
-msgid "Defined but empty/non-scalar"
+#. Plugin URI of the plugin
+#: debug-troubleshooter.php:4
+msgid "https://wordpress.org/plugins/debugger-troubleshooter"
 msgstr ""
 
-#: debug-troubleshooter.php:316
-msgid "Disable Live Debug"
+#. Description of the plugin
+#: debug-troubleshooter.php:5
+msgid "A WordPress plugin for debugging and troubleshooting, allowing simulated plugin deactivation and theme switching without affecting the live site."
 msgstr ""
 
-#: debug-troubleshooter.php:511
-msgid "Document Root:"
+#. Author of the plugin
+#: debug-troubleshooter.php:9
+msgid "Jhimross"
 msgstr ""
 
-#: debug-troubleshooter.php:316
-msgid "Enable Live Debug"
+#. Author URI of the plugin
+#: debug-troubleshooter.php:10
+msgid "https://profiles.wordpress.org/jhimross"
 msgstr ""
 
-#: debug-troubleshooter.php:321
-msgid "Enable this to turn on WP_DEBUG without editing your wp-config.php file. Errors will be logged to the debug.log file below, not displayed on the site."
-msgstr ""
-
-#: debug-troubleshooter.php:224
-msgid "Enter Troubleshooting Mode"
-msgstr ""
-
-#: debug-troubleshooter.php:229
-msgid "Enter Troubleshooting Mode to simulate deactivating plugins and switching themes without affecting your live website for other visitors. This mode uses browser cookies and only applies to your session."
-msgstr ""
-
-#: debug-troubleshooter.php:177
-msgid "Error"
-msgstr ""
-
-#: debug-troubleshooter.php:224
-msgid "Exit Troubleshooting Mode"
-msgstr ""
-
-#: debug-troubleshooter.php:1086
-msgid "Exit User Simulation"
-msgstr ""
-
-#: debug-troubleshooter.php:485
-msgid "GD Library:"
-msgstr ""
-
-#: debug-troubleshooter.php:200
-msgid "General Tools"
-msgstr ""
-
-#: debug-troubleshooter.php:985
-msgid "Go to Debugger & Troubleshooter page to manage."
-msgstr ""
-
-#: debug-troubleshooter.php:512
-msgid "HTTPS:"
-msgstr ""
-
-#: debug-troubleshooter.php:181
-msgid "Hide"
-msgstr ""
-
-#: debug-troubleshooter.php:486
-msgid "Imagick Library:"
-msgstr ""
-
-#: debug-troubleshooter.php:455
-msgid "Inactive Plugins:"
-msgstr ""
-
-#: debug-troubleshooter.php:429
-msgid "Inactive Themes:"
-msgstr ""
-
-#: debug-troubleshooter.php:1656
-msgid "Incompatible"
-msgstr ""
-
-#: debug-troubleshooter.php:1634
-msgid "Initializing..."
-msgstr ""
-
-#: debug-troubleshooter.php:1781
-msgid "Invalid answer."
-msgstr ""
-
-#: debug-troubleshooter.php:1241
-msgid "Invalid email address."
-msgstr ""
-
-#: debug-troubleshooter.php:2000
-msgid "Invalid target PHP version."
-msgstr ""
-
-#: debug-troubleshooter.php:966
-msgid "Invalid troubleshooting session."
-msgstr ""
-
-#: debug-troubleshooter.php:1459
-msgid "Is the issue/error still happening on your site?"
-msgstr ""
-
-#: debug-troubleshooter.php:1394
-msgid "Is your site experiencing a fatal error, white screen of death, or buggy behavior? Instead of deactivating every plugin one by one, the Conflict Checker uses a smart binary search algorithm to find the exact culprit plugin in a few steps. Best of all, it only runs for your session, keeping the live site fully functional for your visitors."
-msgstr ""
-
-#: debug-troubleshooter.php:745
-msgid "Live Debug mode disabled."
-msgstr ""
-
-#: debug-troubleshooter.php:743
-msgid "Live Debug mode enabled."
-msgstr ""
-
-#: debug-troubleshooter.php:313
-msgid "Live Debugging"
-msgstr ""
-
-#: debug-troubleshooter.php:482
-msgid "Max Execution Time:"
-msgstr ""
-
-#: debug-troubleshooter.php:483
-msgid "Max Input Vars:"
-msgstr ""
-
-#: debug-troubleshooter.php:478
-msgid "Memory Limit:"
-msgstr ""
-
-#: debug-troubleshooter.php:1867
-msgid "Moving to Step %d. Reloading page..."
-msgstr ""
-
-#: debug-troubleshooter.php:419
-msgid "Multisite:"
-msgstr ""
-
-#: debug-troubleshooter.php:496
-msgid "MySQL Version:"
-msgstr ""
-
-#: debug-troubleshooter.php:453
-msgid "Network Active Plugins:"
-msgstr ""
-
-#: debug-troubleshooter.php:1434
-msgid "No active plugins found to troubleshoot."
-msgstr ""
-
-#: debug-troubleshooter.php:285
-msgid "No plugins found."
-msgstr ""
-
-#: debug-troubleshooter.php:1470
-msgid "No, it is fixed!"
-msgstr ""
-
-#: debug-troubleshooter.php:1069
-msgid "Note: You can exit the simulation at any time using the "Exit Simulation" button in the Admin Bar."
-msgstr ""
-
-#: debug-troubleshooter.php:384
-msgid "OK"
-msgstr ""
-
-#: debug-troubleshooter.php:202
-msgid "PHP Compatibility"
-msgstr ""
-
-#: debug-troubleshooter.php:475
-msgid "PHP Information"
-msgstr ""
-
-#: debug-troubleshooter.php:1599
-msgid "PHP Version Compatibility Checker"
-msgstr ""
-
-#: debug-troubleshooter.php:477
-msgid "PHP Version:"
-msgstr ""
-
-#: debug-troubleshooter.php:479
-msgid "Peak Memory Usage:"
-msgstr ""
-
-#: debug-troubleshooter.php:418
-msgid "Permalink Structure:"
-msgstr ""
-
-#: debug-troubleshooter.php:735 debug-troubleshooter.php:757 debug-troubleshooter.php:850 debug-troubleshooter.php:920 debug-troubleshooter.php:1147 debug-troubleshooter.php:1152 debug-troubleshooter.php:1235 debug-troubleshooter.php:1674 debug-troubleshooter.php:1776 debug-troubleshooter.php:1882 debug-troubleshooter.php:1939 debug-troubleshooter.php:1992
-msgid "Permission denied."
-msgstr ""
-
-#: debug-troubleshooter.php:1603
-msgid "Planning on upgrading your server's PHP version? Use this scanner to verify whether WordPress core, your active plugins, and your active theme are compatible with your target PHP version. It scans the plugin/theme metadata headers and checks the code files for deprecated functions and compatibility issues."
-msgstr ""
-
-#: debug-troubleshooter.php:2048
-msgid "Plugin file not found."
-msgstr ""
-
-#: debug-troubleshooter.php:450
-msgid "Plugins"
-msgstr ""
-
-#: debug-troubleshooter.php:480
-msgid "Post Max Size:"
-msgstr ""
-
-#: debug-troubleshooter.php:347
-msgid "Recipient Email Address"
-msgstr ""
-
-#: debug-troubleshooter.php:1425
-msgid "Required"
-msgstr ""
-
-#: debug-troubleshooter.php:2020 debug-troubleshooter.php:2058
-msgid "Requires PHP %s+ (selected version is PHP %s)."
-msgstr ""
-
-#: debug-troubleshooter.php:1580
-msgid "Restart Check"
-msgstr ""
-
-#: debug-troubleshooter.php:1627
-msgid "Run Compatibility Check"
-msgstr ""
-
-#: debug-troubleshooter.php:338
-msgid "SMTP / Mail Debugger"
-msgstr ""
-
-#: debug-troubleshooter.php:1609
-msgid "Select Target PHP Version:"
-msgstr ""
-
-#: debug-troubleshooter.php:1055
-msgid "Select User to Simulate"
-msgstr ""
-
-#: debug-troubleshooter.php:237
-msgid "Select a theme to preview. This will change the theme for your session only."
-msgstr ""
-
-#: debug-troubleshooter.php:1400
-msgid "Select any critical plugins that MUST remain active during troubleshooting (e.g. WooCommerce or Page Builders). The Debugger & Troubleshooter plugin is automatically kept active to prevent breaking this interface."
-msgstr ""
-
-#: debug-troubleshooter.php:353
-msgid "Send Test Email"
-msgstr ""
-
-#: debug-troubleshooter.php:342
-msgid "Send a test email to verify your site's mail configuration. If the email fails, the plugin will attempt to capture the exact error message."
-msgstr ""
-
-#: debug-troubleshooter.php:510
-msgid "Server Address:"
-msgstr ""
-
-#: debug-troubleshooter.php:506
-msgid "Server Information"
-msgstr ""
-
-#: debug-troubleshooter.php:509
-msgid "Server Protocol:"
-msgstr ""
-
-#: debug-troubleshooter.php:180 debug-troubleshooter.php:429 debug-troubleshooter.php:455
-msgid "Show All"
-msgstr ""
-
-#: debug-troubleshooter.php:253
-msgid "Simulate Plugin Deactivation"
-msgstr ""
-
-#: debug-troubleshooter.php:235
-msgid "Simulate Theme Switch"
-msgstr ""
-
-#: debug-troubleshooter.php:1066
-msgid "Simulate User"
-msgstr ""
-
-#: debug-troubleshooter.php:210
-msgid "Site Information"
-msgstr ""
-
-#: debug-troubleshooter.php:417
-msgid "Site Language:"
-msgstr ""
-
-#: debug-troubleshooter.php:1441
-msgid "Start Conflict Check"
-msgstr ""
-
-#: debug-troubleshooter.php:1451
-msgid "Step %d: Narrowing down the suspects"
-msgstr ""
-
-#: debug-troubleshooter.php:176
+#: debug-troubleshooter.php:171
 msgid "Success"
 msgstr ""
 
-#: debug-troubleshooter.php:1244
-msgid "Test Email from %s"
+#: debug-troubleshooter.php:172
+msgid "Error"
 msgstr ""
 
-#: debug-troubleshooter.php:1263
-msgid "Test email sent successfully! Please check your inbox (and spam folder)."
+#: debug-troubleshooter.php:173
+#: debug-troubleshooter.php:240
+msgid "Copy to Clipboard"
 msgstr ""
 
-#: debug-troubleshooter.php:2225
-msgid "The ${var} string interpolation syntax is deprecated in PHP 8.2."
+#: debug-troubleshooter.php:174
+msgid "Copied!"
 msgstr ""
 
-#: debug-troubleshooter.php:1526
-msgid "The binary troubleshooter has isolated the plugin that is causing the conflict on your site."
+#: debug-troubleshooter.php:175
+#: includes/class-dbgtbl-site-info.php:121
+#: includes/class-dbgtbl-site-info.php:144
+msgid "Show All"
 msgstr ""
 
-#: debug-troubleshooter.php:1471
-msgid "The bug is gone"
+#: debug-troubleshooter.php:176
+msgid "Hide"
 msgstr ""
 
-#: debug-troubleshooter.php:1465
-msgid "The bug is still active"
+#: debug-troubleshooter.php:180
+msgid "All"
 msgstr ""
 
-#: debug-troubleshooter.php:1266
-msgid "The email could not be sent."
+#: debug-troubleshooter.php:181
+msgid "Fatal"
 msgstr ""
 
-#: debug-troubleshooter.php:426
-msgid "Themes"
+#: debug-troubleshooter.php:182
+msgid "Warning"
 msgstr ""
 
-#: debug-troubleshooter.php:1695
-msgid "There are no active suspect plugins to troubleshoot. Make sure there are other active plugins besides the excluded ones."
+#: debug-troubleshooter.php:183
+msgid "Notice"
 msgstr ""
 
-#: debug-troubleshooter.php:1246
-msgid "This is a test email sent from the Debugger & Troubleshooter plugin to verify mail delivery.\n\nSite: %s\nTime: %s\nSent by: %s\n\nIf you received this, your site's mail configuration is working correctly."
+#: debug-troubleshooter.php:184
+msgid "Deprecated"
 msgstr ""
 
-#: debug-troubleshooter.php:221
-msgid "Troubleshooting Mode"
+#: debug-troubleshooter.php:185
+msgid "Database"
 msgstr ""
 
-#: debug-troubleshooter.php:982
-msgid "Troubleshooting Mode is Active!"
+#: debug-troubleshooter.php:186
+#: includes/class-dbgtbl-components.php:285
+msgid "Other"
 msgstr ""
 
-#: debug-troubleshooter.php:886
-msgid "Troubleshooting mode activated."
+#: debug-troubleshooter.php:188
+#: includes/class-dbgtbl-live-debug.php:97
+msgid "All sources"
 msgstr ""
 
-#: debug-troubleshooter.php:908
-msgid "Troubleshooting mode deactivated."
+#: debug-troubleshooter.php:189
+msgid "No log file yet. It will be created when the first error is logged."
 msgstr ""
 
-#: debug-troubleshooter.php:949
-msgid "Troubleshooting session not found."
+#: debug-troubleshooter.php:190
+msgid "The log file exists but is not readable by PHP."
 msgstr ""
 
-#: debug-troubleshooter.php:1788
-msgid "Troubleshooting session or conflict check not found."
+#: debug-troubleshooter.php:191
+msgid "The log is empty. No errors have been logged."
 msgstr ""
 
-#: debug-troubleshooter.php:969
-msgid "Troubleshooting state updated successfully. Refreshing page..."
+#: debug-troubleshooter.php:192
+msgid "No entries match the current filters."
 msgstr ""
 
-#: debug-troubleshooter.php:1575
-msgid "Unable to Locate Conflict Source"
+#. translators: 1: Log file path, 2: File size, 3: Number of entries.
+#: debug-troubleshooter.php:194
+#, php-format
+msgid "%1$s · %2$s · %3$s entries"
 msgstr ""
 
-#: debug-troubleshooter.php:554
-msgid "Undefined"
+#: debug-troubleshooter.php:195
+msgid "Showing entries from the last 2 MB of the log only."
 msgstr ""
 
-#: debug-troubleshooter.php:481
-msgid "Upload Max Filesize:"
+#: debug-troubleshooter.php:196
+msgid "The log file is very large. Download it for safekeeping, then clear it to keep the site fast."
 msgstr ""
 
-#: debug-troubleshooter.php:2220
-msgid "Use of deprecated function `utf8_decode()`. Use mb_convert_encoding instead."
+#. translators: %d: Number of times an error occurred.
+#: debug-troubleshooter.php:198
+#, php-format
+msgid "%d×"
 msgstr ""
 
-#: debug-troubleshooter.php:2216
-msgid "Use of deprecated function `utf8_encode()`. Use mb_convert_encoding instead."
+#: debug-troubleshooter.php:199
+msgid "First seen"
 msgstr ""
 
-#: debug-troubleshooter.php:2191
-msgid "Use of removed function `convert_cyr_string()`."
+#: debug-troubleshooter.php:200
+msgid "Last seen"
 msgstr ""
 
-#: debug-troubleshooter.php:2167
-msgid "Use of removed function `create_function()`."
+#: debug-troubleshooter.php:201
+msgid "identified from the stack trace"
 msgstr ""
 
-#: debug-troubleshooter.php:2175
-msgid "Use of removed function `define_syslog_variables()`."
+#: debug-troubleshooter.php:202
+msgid "Stack trace"
 msgstr ""
 
-#: debug-troubleshooter.php:2171
-msgid "Use of removed function `each()`. Replace with foreach."
+#. translators: %s: Log file path.
+#: debug-troubleshooter.php:204
+#, php-format
+msgid "Are you sure you want to clear %s? This action cannot be undone."
 msgstr ""
 
-#: debug-troubleshooter.php:2195
-msgid "Use of removed function `ezmlm_hash()`."
+#: debug-troubleshooter.php:205
+msgid "Confirm Action"
 msgstr ""
 
-#: debug-troubleshooter.php:2183
-msgid "Use of removed function `get_magic_quotes_gpc()`."
+#: debug-troubleshooter.php:206
+msgid "Clear all recorded performance profiles?"
 msgstr ""
 
-#: debug-troubleshooter.php:2187
-msgid "Use of removed function `get_magic_quotes_runtime()`."
+#: debug-troubleshooter.php:207
+#: includes/class-dbgtbl-profiler.php:743
+msgid "Enable Profiler"
 msgstr ""
 
-#: debug-troubleshooter.php:2203
-msgid "Use of removed function `hebrevc()`. Use nl2br(hebrev()) instead."
+#: debug-troubleshooter.php:208
+#: includes/class-dbgtbl-profiler.php:743
+msgid "Disable Profiler"
 msgstr ""
 
-#: debug-troubleshooter.php:2179
-msgid "Use of removed function `magic_quotes_runtime()`."
+#: debug-troubleshooter.php:209
+msgid "An AJAX error occurred."
 msgstr ""
 
-#: debug-troubleshooter.php:2199
-msgid "Use of removed function `restore_include_path()`."
+#: debug-troubleshooter.php:226
+msgid "Debugger & Troubleshooter sections"
 msgstr ""
 
-#: debug-troubleshooter.php:301
-msgid "User Role Simulator"
+#: debug-troubleshooter.php:227
+msgid "General Tools"
 msgstr ""
 
-#: debug-troubleshooter.php:1178
-msgid "User simulation activated. Redirecting..."
+#: debug-troubleshooter.php:228
+msgid "Conflict Checker"
 msgstr ""
 
-#: debug-troubleshooter.php:1205
-msgid "User simulation deactivated."
+#: debug-troubleshooter.php:229
+msgid "PHP Compatibility"
 msgstr ""
 
-#: debug-troubleshooter.php:1546
-msgid "Version:"
+#: debug-troubleshooter.php:230
+msgid "Performance"
 msgstr ""
 
-#: debug-troubleshooter.php:305
-msgid "View the site as a specific user or role. This allows you to test permissions and user-specific content without logging out. This only affects your session."
+#: debug-troubleshooter.php:238
+msgid "Site Information"
 msgstr ""
 
-#: debug-troubleshooter.php:1652
+#: debug-troubleshooter.php:281
+msgid "OK"
+msgstr ""
+
+#: debug-troubleshooter.php:293
+msgid "Cancel"
+msgstr ""
+
+#: debug-troubleshooter.php:295
+msgid "Confirm"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:63
+#, php-format
+msgid "WordPress %1$s has limited/beta support for PHP %2$s. Recommended WordPress version for this PHP version is %3$s+."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:65
+#, php-format
+msgid "WordPress %1$s is not compatible with PHP %2$s. Recommended WordPress version for this PHP version is %3$s+."
+msgstr ""
+
+#. translators: 1: Required PHP version, 2: Selected target PHP version.
+#: includes/class-dbgtbl-compat-checker.php:100
+#, php-format
+msgid "Requires PHP %1$s+ (selected version is PHP %2$s)."
+msgstr ""
+
+#. translators: %d: Number of PHP files.
+#: includes/class-dbgtbl-compat-checker.php:143
+#, php-format
+msgid "%d PHP file scanned"
+msgid_plural "%d PHP files scanned"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of PHP files.
+#: includes/class-dbgtbl-compat-checker.php:147
+#, php-format
+msgid "%d skipped (very large file or scan limit reached)"
+msgid_plural "%d skipped (very large files or scan limit reached)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dbgtbl-compat-checker.php:161
+#: includes/class-dbgtbl-compat-checker.php:206
+#: includes/class-dbgtbl-conflict-checker.php:163
+#: includes/class-dbgtbl-conflict-checker.php:220
+#: includes/class-dbgtbl-conflict-checker.php:269
+#: includes/class-dbgtbl-live-debug.php:126
+#: includes/class-dbgtbl-live-debug.php:160
+#: includes/class-dbgtbl-log-viewer.php:413
+#: includes/class-dbgtbl-log-viewer.php:425
+#: includes/class-dbgtbl-mail-tester.php:87
+#: includes/class-dbgtbl-profiler.php:638
+#: includes/class-dbgtbl-profiler.php:682
+#: includes/class-dbgtbl-troubleshoot-mode.php:251
+#: includes/class-dbgtbl-troubleshoot-mode.php:275
+#: includes/class-dbgtbl-user-simulator.php:238
+#: includes/class-dbgtbl-user-simulator.php:276
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:213
+msgid "Invalid target PHP version."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:236
+msgid "Plugin file not found."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:245
+msgid "Unknown item type."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:257
+msgid "PHP Version Compatibility Checker"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:261
+msgid "Planning on upgrading your server's PHP version? Use this scanner to verify whether WordPress core, your active plugins, and your active theme are compatible with your target PHP version. It scans the plugin/theme metadata headers and checks the code files for deprecated functions and compatibility issues."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:267
+msgid "Select Target PHP Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:276
+msgid " (Current Server PHP)"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:285
+msgid "Run Compatibility Check"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:292
+msgid "Initializing..."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:306
+msgid "Compatible"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-checker.php:310
 msgid "Warnings"
 msgstr ""
 
-#: debug-troubleshooter.php:1454
+#: includes/class-dbgtbl-compat-checker.php:314
+msgid "Incompatible"
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:53
+msgid "Use of removed function `create_function()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:54
+msgid "Use of removed function `each()`. Replace with foreach."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:55
+msgid "Use of removed function `define_syslog_variables()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:56
+msgid "Use of removed function `magic_quotes_runtime()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:57
+msgid "Use of removed function `get_magic_quotes_gpc()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:58
+msgid "Use of removed function `get_magic_quotes_runtime()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:59
+msgid "Use of removed function `convert_cyr_string()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:60
+msgid "Use of removed function `ezmlm_hash()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:61
+msgid "Use of removed function `restore_include_path()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:62
+msgid "Use of removed function `hebrevc()`. Use nl2br(hebrev()) instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:63
+msgid "Use of removed function `money_format()`. Use NumberFormatter instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:64
+msgid "Use of removed function `fgetss()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:65
+msgid "Use of removed function `image2wbmp()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:66
+msgid "Use of removed function `ldap_sort()`."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:76
+msgid "Use of deprecated function `strftime()`. Use date() or IntlDateFormatter instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:80
+msgid "Use of deprecated function `gmstrftime()`. Use gmdate() or IntlDateFormatter instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:87
+msgid "Use of deprecated function `utf8_encode()`. Use mb_convert_encoding instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:91
+msgid "Use of deprecated function `utf8_decode()`. Use mb_convert_encoding instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:183
+msgid "The ${var} string interpolation syntax is deprecated in PHP 8.2. Use {$var} instead."
+msgstr ""
+
+#: includes/class-dbgtbl-compat-scanner.php:371
+msgid "Curly brace offset access is removed in PHP 8.0."
+msgstr ""
+
+#: includes/class-dbgtbl-components.php:251
+msgid "WordPress Core"
+msgstr ""
+
+#. translators: %s: MU plugin file or folder name.
+#: includes/class-dbgtbl-components.php:269
+#, php-format
+msgid "MU Plugin: %s"
+msgstr ""
+
+#. translators: %s: Theme name.
+#: includes/class-dbgtbl-components.php:276
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#. translators: %s: Drop-in file name.
+#: includes/class-dbgtbl-components.php:281
+#, php-format
+msgid "Drop-in: %s"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:181
+msgid "There are no active suspect plugins to troubleshoot. Make sure there are other active plugins besides the excluded ones."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:189
+#: includes/class-dbgtbl-troubleshoot-mode.php:258
+msgid "Could not install the troubleshooting MU plugin. Please check filesystem permissions."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:207
+msgid "Conflict check started! Page will reload to apply deactivations."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:225
+msgid "Invalid answer."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:230
+msgid "Troubleshooting session or conflict check not found."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:240
+msgid "Culprit plugin identified successfully!"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:248
+msgid "Could not isolate the culprit plugin."
+msgstr ""
+
+#. translators: %d: Conflict check step number.
+#: includes/class-dbgtbl-conflict-checker.php:255
+#, php-format
+msgid "Moving to Step %d. Reloading page..."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:295
+msgid "Conflict check reset. Site returned to original settings."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:309
+msgid "Conflict Checker (Binary Troubleshooter)"
+msgstr ""
+
+#. translators: %d: Conflict check step number.
+#: includes/class-dbgtbl-conflict-checker.php:313
+#, php-format
+msgid "Check Active - Step %d"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:322
+msgid "Is your site experiencing a fatal error, white screen of death, or buggy behavior? Instead of deactivating every plugin one by one, the Conflict Checker uses a smart binary search algorithm to find the exact culprit plugin in a few steps. Best of all, it only runs for your session, keeping the live site fully functional for your visitors."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:326
+msgid "1. Select Essential Plugins to Keep Active"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:328
+msgid "Select any critical plugins that MUST remain active during troubleshooting (e.g. WooCommerce or Page Builders). The Debugger & Troubleshooter plugin is automatically kept active to prevent breaking this interface."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:353
+msgid "Required"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:362
+msgid "No active plugins found to troubleshoot."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:369
+msgid "Start Conflict Check"
+msgstr ""
+
+#. translators: %d: Conflict check step number.
+#: includes/class-dbgtbl-conflict-checker.php:381
+#, php-format
+msgid "Step %d: Narrowing down the suspects"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:385
 msgid "We have temporarily deactivated half of your suspect plugins in this troubleshooting session. Please test the bug on your website in another browser window or tab."
 msgstr ""
 
-#: debug-troubleshooter.php:1577
-msgid "We went through all steps but could not isolate a single plugin. This can happen if the issue is theme-related, core-related, or if the answers given during the process were inconsistent."
+#: includes/class-dbgtbl-conflict-checker.php:390
+msgid "Is the issue/error still happening on your site?"
 msgstr ""
 
-#: debug-troubleshooter.php:508
-msgid "Web Server:"
-msgstr ""
-
-#: debug-troubleshooter.php:2127
-msgid "WordPress %s has limited/beta support for PHP %s. Recommended WordPress version for PHP 8.4+ is 6.6+."
-msgstr ""
-
-#: debug-troubleshooter.php:2133
-msgid "WordPress %s has limited/beta support for PHP %s. Recommended WordPress version for PHP 8.5+ is 7.0+."
-msgstr ""
-
-#: debug-troubleshooter.php:2103
-msgid "WordPress %s is not compatible with PHP %s. Recommended WordPress version for PHP 8.0+ is 5.6+."
-msgstr ""
-
-#: debug-troubleshooter.php:2109
-msgid "WordPress %s is not compatible with PHP %s. Recommended WordPress version for PHP 8.1+ is 5.9+."
-msgstr ""
-
-#: debug-troubleshooter.php:2115
-msgid "WordPress %s is not compatible with PHP %s. Recommended WordPress version for PHP 8.2+ is 6.1+."
-msgstr ""
-
-#: debug-troubleshooter.php:2121
-msgid "WordPress %s is not compatible with PHP %s. Recommended WordPress version for PHP 8.3+ is 6.4+."
-msgstr ""
-
-#: debug-troubleshooter.php:517
-msgid "WordPress Constants"
-msgstr ""
-
-#: debug-troubleshooter.php:414
-msgid "WordPress Information"
-msgstr ""
-
-#: debug-troubleshooter.php:416
-msgid "WordPress Version:"
-msgstr ""
-
-#: debug-troubleshooter.php:2097
-msgid "WordPress requires PHP 5.6.20 or higher. Target PHP %s is not supported."
-msgstr ""
-
-#: debug-troubleshooter.php:1464
+#: includes/class-dbgtbl-conflict-checker.php:395
 msgid "Yes, still broken"
 msgstr ""
 
-#: debug-troubleshooter.php:983
-msgid "You are currently in a special troubleshooting session. Your simulated theme and plugin states are not affecting the live site for other visitors."
+#: includes/class-dbgtbl-conflict-checker.php:396
+msgid "The bug is still active"
 msgstr ""
 
-#: debug-troubleshooter.php:484
+#: includes/class-dbgtbl-conflict-checker.php:401
+msgid "No, it is fixed!"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:402
+msgid "The bug is gone"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:407
+msgid "Current Suspect Summary:"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:409
+msgid "Active suspects:"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:410
+msgid "Deactivated suspects:"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:415
+msgid "Active Group"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:427
+msgid "Deactivated Group"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:442
+msgid "Abort Check and Restore All Plugins"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:455
+msgid "Conflict Found! Culprit Identified"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:457
+msgid "The binary troubleshooter has isolated the plugin that is causing the conflict on your site."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:477
+msgid "Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:482
+msgid "Author:"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:490
+msgid "Deactivate Plugin Globally"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:494
+msgid "Close Check (Keep Enabled)"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:506
+msgid "Unable to Locate Conflict Source"
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:508
+msgid "We went through all steps but could not isolate a single plugin. This can happen if the issue is theme-related, core-related, or if the answers given during the process were inconsistent."
+msgstr ""
+
+#: includes/class-dbgtbl-conflict-checker.php:511
+msgid "Restart Check"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:55
+msgid "Live Debugging"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:58
+msgid "Disable Live Debug"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:58
+msgid "Enable Live Debug"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:63
+msgid "Log PHP errors, warnings, notices and WordPress deprecation notices without editing wp-config.php. Errors are written to the log file only and are never shown to visitors."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:67
+msgid "WP_DEBUG and WP_DEBUG_LOG are already enabled in wp-config.php, so errors are being logged. Live Debug is not needed, but you can still use the log viewer below."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:72
+msgid "The early loader could not be written to wp-content/mu-plugins. Live Debug still works, but errors from plugins that load before this one may be missed. Check that the folder is writable, then disable and re-enable Live Debug."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:78
+msgid "Debug Log Viewer"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:82
+msgid "Auto-refresh"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:84
+#: includes/class-dbgtbl-profiler.php:774
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:85
+msgid "Download"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:86
+msgid "Clear Log"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:94
+msgid "Filter by level"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:96
+msgid "Filter by source"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:99
+msgid "Search messages…"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:100
+msgid "View"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:101
+msgid "Grouped"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:102
+msgid "Raw"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:108
+msgid "Loading log…"
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:111
+msgid "Raw debug log"
+msgstr ""
+
+#. translators: %s: Log file path.
+#: includes/class-dbgtbl-live-debug.php:140
+#, php-format
+msgid "Live Debug enabled. PHP errors, warnings, notices and WordPress deprecation notices are now logged to %s (never shown to visitors)."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:144
+msgid "Note: the early loader could not be written to wp-content/mu-plugins, so errors from plugins that load before this one may be missed."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:148
+msgid "Live Debug disabled."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:167
+msgid "Could not initialize the WordPress filesystem."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:175
+msgid "Debug log is not writable."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:178
+msgid "Debug log cleared successfully."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:180
+msgid "Could not clear the debug log."
+msgstr ""
+
+#: includes/class-dbgtbl-live-debug.php:183
+msgid "Debug log does not exist."
+msgstr ""
+
+#. translators: %s: Log file path.
+#: includes/class-dbgtbl-log-viewer.php:119
+#, php-format
+msgid "Log file %s does not exist yet or is not readable."
+msgstr ""
+
+#: includes/class-dbgtbl-log-viewer.php:123
+#: includes/class-dbgtbl-log-viewer.php:362
+msgid "The log file is empty."
+msgstr ""
+
+#: includes/class-dbgtbl-log-viewer.php:433
+msgid "The log file does not exist or is not readable."
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:51
+msgid "SMTP / Mail Debugger"
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:55
+msgid "Send a test email to verify your site's mail configuration. If the email fails, the plugin will attempt to capture the exact error message."
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:60
+msgid "Recipient Email Address"
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:66
+msgid "Send Test Email"
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:93
+msgid "Invalid email address."
+msgstr ""
+
+#. translators: %s: Site name.
+#: includes/class-dbgtbl-mail-tester.php:97
+#, php-format
+msgid "Test Email from %s"
+msgstr ""
+
+#. translators: 1: Site URL, 2: Current time, 3: User display name.
+#: includes/class-dbgtbl-mail-tester.php:100
+#, php-format
+msgid ""
+"This is a test email sent from the Debugger & Troubleshooter plugin to verify mail delivery.\n"
+"\n"
+"Site: %1$s\n"
+"Time: %2$s\n"
+"Sent by: %3$s\n"
+"\n"
+"If you received this, your site's mail configuration is working correctly."
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:113
+msgid "Test email sent successfully! Please check your inbox (and spam folder)."
+msgstr ""
+
+#: includes/class-dbgtbl-mail-tester.php:117
+msgid "The email could not be sent."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:247
+msgid "Short-circuited by pre_http_request"
+msgstr ""
+
+#. translators: %s: Number of database queries.
+#: includes/class-dbgtbl-profiler.php:582
+#, php-format
+msgid "%s query"
+msgid_plural "%s queries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dbgtbl-profiler.php:590
+msgid "Debugger & Troubleshooter: Performance Profiler"
+msgstr ""
+
+#. translators: 1: Query count, 2: Total query time in ms.
+#: includes/class-dbgtbl-profiler.php:597
+#, php-format
+msgid "Database: %1$s queries in %2$s ms"
+msgstr ""
+
+#. translators: 1: Plugin/theme name, 2: Query time in ms.
+#: includes/class-dbgtbl-profiler.php:607
+#, php-format
+msgid "Most query time: %1$s (%2$s ms)"
+msgstr ""
+
+#. translators: 1: HTTP request count, 2: Total time in ms.
+#: includes/class-dbgtbl-profiler.php:619
+#, php-format
+msgid "HTTP API: %1$s requests in %2$s ms"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:625
+msgid "View full report →"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:660
+msgid "Performance Profiler enabled for your account for the next 24 hours. Browse your site, then come back here to see the results."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:662
+msgid "Note: the early loader could not be written to wp-content/mu-plugins, so plugin load times will only cover plugins that load after this one."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:665
+msgid "Performance Profiler disabled."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:688
+msgid "Profile history cleared."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:733
+msgid "Front end"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:734
+msgid "Admin"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:735
+msgid "AJAX"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:736
+msgid "REST API"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:741
+msgid "Performance Profiler"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:748
+msgid "Find out what makes a page slow. While enabled, every page you load (front end, admin, AJAX and REST) records its load time, memory, database queries, external HTTP requests and per-plugin load time. Only your own requests are profiled; visitors are not affected."
+msgstr ""
+
+#. translators: %s: Human readable time remaining, e.g. "23 hours".
+#: includes/class-dbgtbl-profiler.php:757
+#, php-format
+msgid "Profiling is on. A live summary appears in the admin bar on every page. It turns off automatically in %s."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:767
+msgid "SAVEQUERIES is defined as false in wp-config.php, so database query details cannot be collected. Remove that line to see query data."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:772
+msgid "Recent requests"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:775
+msgid "Clear History"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:780
+msgid "No profiles yet. Visit a few pages of your site, then refresh this page."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:780
+msgid "Enable the profiler to start collecting data."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:784
+msgid "Request"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:785
+#: includes/class-dbgtbl-profiler.php:831
+#: includes/class-dbgtbl-profiler.php:871
+#: includes/class-dbgtbl-profiler.php:946
+#: includes/class-dbgtbl-profiler.php:980
+msgid "Time"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:786
+#: includes/class-dbgtbl-profiler.php:832
+#: includes/class-dbgtbl-profiler.php:871
+msgid "Queries"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:787
+#: includes/class-dbgtbl-profiler.php:833
+msgid "HTTP"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:788
+#: includes/class-dbgtbl-profiler.php:834
+msgid "Memory"
+msgstr ""
+
+#. translators: %s: Human readable time difference, e.g. "5 mins".
+#: includes/class-dbgtbl-profiler.php:825
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:839
+msgid "Timeline"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:868
+msgid "Query time by plugin / theme"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:871
+#: includes/class-dbgtbl-profiler.php:946
+msgid "Component"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:888
+msgid "Query details unavailable (SAVEQUERIES is disabled)."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:893
+msgid "Plugin load time"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:896
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:896
+msgid "Load time"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:913
+msgid "Time to include each plugin file. Plugins that load before Debugger & Troubleshooter are not measured because the early loader is not installed."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:914
+msgid "Time to include each plugin's main file (code that runs at load time, not on later hooks)."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:923
+msgid "Slowest queries"
+msgstr ""
+
+#. translators: 1: Number of slow queries, 2: Threshold in ms.
+#: includes/class-dbgtbl-profiler.php:928
+#, php-format
+msgid "%1$d over %2$d ms"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:937
+msgid "Duplicate queries"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:938
+msgid "The same query running many times on one page is usually a missing cache or a query inside a loop."
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:943
+msgid "External HTTP requests"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:946
+msgid "URL"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:946
+msgid "Status"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:978
+msgid "Query"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:979
+msgid "Count"
+msgstr ""
+
+#: includes/class-dbgtbl-profiler.php:981
+msgid "Caller"
+msgstr ""
+
+#. translators: %s: SQLite Database Integration driver version.
+#: includes/class-dbgtbl-site-info.php:36
+#, php-format
+msgid "SQLite Database Integration %s"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:42
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:93
+msgid "Not defined"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:106
+msgid "WordPress Information"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:108
+msgid "WordPress Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:109
+msgid "Site Language:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:110
+msgid "Permalink Structure:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:111
+msgid "Multisite:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:118
+msgid "Themes"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:119
+msgid "Active Theme:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:121
+msgid "Inactive Themes:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:139
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:140
+msgid "Active Plugins:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:142
+msgid "Network Active Plugins:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:144
+msgid "Inactive Plugins:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:164
+msgid "PHP Information"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:166
+msgid "PHP Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:167
+msgid "Memory Limit:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:168
+msgid "Peak Memory Usage:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:169
+msgid "Post Max Size:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:170
+msgid "Upload Max Filesize:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:171
+msgid "Max Execution Time:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:172
+msgid "Max Input Vars:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:173
 msgid "cURL Extension:"
 msgstr ""
 
-#: debug-troubleshooter.php:711
-msgid "debug.log file does not exist or is not readable."
+#: includes/class-dbgtbl-site-info.php:174
+msgid "GD Library:"
 msgstr ""
 
-#: debug-troubleshooter.php:715
-msgid "debug.log is empty."
+#: includes/class-dbgtbl-site-info.php:175
+msgid "Imagick Library:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:182
+msgid "Database Information"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:184
+msgid "Database Engine:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:186
+msgid "SQLite Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:188
+msgid "Database File:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:191
+msgid "Database Server Version:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:192
+msgid "DB Name:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:193
+msgid "DB Host:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:195
+msgid "DB Charset:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:196
+msgid "DB Collate:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:201
+msgid "Server Information"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:203
+msgid "Web Server:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:204
+msgid "Server Protocol:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:205
+msgid "Server Address:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:206
+msgid "Document Root:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:207
+msgid "HTTPS:"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:212
+msgid "WordPress Constants"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:246
+msgid "Defined but empty/non-scalar"
+msgstr ""
+
+#: includes/class-dbgtbl-site-info.php:249
+msgid "Undefined"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:167
+msgid "Troubleshooting Mode"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:170
+msgid "Exit Troubleshooting Mode"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:170
+msgid "Enter Troubleshooting Mode"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:175
+msgid "Enter Troubleshooting Mode to simulate deactivating plugins and switching themes without affecting your live website for other visitors. This mode uses browser cookies and only applies to your session."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:181
+msgid "Simulate Theme Switch"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:183
+msgid "Select a theme to preview. This will change the theme for your session only."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:196
+msgid "Simulate Plugin Deactivation"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:198
+msgid "Uncheck plugins to simulate deactivating them for your session. Checked plugins stay active."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:227
+msgid "No plugins found."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:233
+msgid "Apply Troubleshooting Changes"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:235
+msgid "Applying changes will refresh the page to reflect your simulated theme and plugin states."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:260
+msgid "Troubleshooting mode activated."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:264
+msgid "Troubleshooting mode deactivated."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:307
+msgid "Invalid troubleshooting session."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:321
+msgid "Troubleshooting state updated successfully. Refreshing page..."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:335
+msgid "Troubleshooting Mode is Active!"
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:336
+msgid "You are currently in a special troubleshooting session. Your simulated theme and plugin states are not affecting the live site for other visitors."
+msgstr ""
+
+#: includes/class-dbgtbl-troubleshoot-mode.php:337
+msgid "Go to Debugger & Troubleshooter page to manage."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:141
+msgid "User Role Simulator"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:145
+msgid "View the site as a specific user or role. This allows you to test permissions and user-specific content without logging out. This only affects your session."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:149
+msgid "Select User to Simulate"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:152
+msgid "-- Select a User --"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:160
+msgid "Simulate User"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:163
+msgid "Note: You can exit the simulation at any time using the \"Exit Simulation\" button in the Admin Bar."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:185
+msgid "Exit User Simulation"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:189
+msgid "Click to return to your original user account"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:208
+msgid "Are you sure you want to exit User Simulation?"
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:224
+#: includes/class-dbgtbl-user-simulator.php:234
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:242
+msgid "Invalid request method."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:246
+msgid "Invalid user."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:269
+msgid "User simulation activated. Redirecting..."
+msgstr ""
+
+#: includes/class-dbgtbl-user-simulator.php:294
+msgid "User simulation deactivated."
 msgstr ""

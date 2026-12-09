@@ -6,8 +6,8 @@ A powerful, session-based WordPress plugin for safe debugging and comprehensive 
 **Tags:** debug, troubleshoot, php info, developer, compatibility, conflict
 **Requires at least:** 5.0
 **Requires PHP:** 7.4
-**Tested up to:** 7.1
-**Stable tag:** 1.6.1
+**Tested up to:** 7.2
+**Stable tag:** 1.6.2
 **License:** GPL-2.0+
 **License URI:** http://www.gnu.org/licenses/gpl-2.0.txt
 **Donate link:** https://paypal.me/jhimross28
@@ -168,6 +168,13 @@ wp eval-file wp-content/plugins/debugger-troubleshooter/tests/run.php
 The `tests/` folder is listed in `.distignore` and is not part of the WordPress.org release.
 
 ## Changelog
+
+### 1.6.2 - 2026-12-09
+* **Compatibility:** Tested up to WordPress 7.2.
+* **Fix:** In Troubleshooting Mode, unchecking a plugin and clicking "Apply Troubleshooting Changes" now simulates deactivating it. Previously the checkboxes in the Conflict Checker tab were sent too, so some plugins stayed active and appeared twice in the session.
+* **Fix:** The Simulate Plugin Deactivation instructions now match how the list works: uncheck a plugin to deactivate it for your session; checked plugins stay active.
+* **Fix:** The main plugin file now declares "Requires at least: 5.0" and "Requires PHP: 7.4", so WordPress blocks activation on unsupported versions and the PHP Compatibility Checker shows the requirement for this plugin.
+* **Screenshots:** Updated for the current interface, including the Smart Log Viewer, SMTP / Mail Debugger, Conflict Checker, PHP Compatibility Checker and Performance Profiler.
 
 ### 1.6.1 - 2026-11-20
 * **Fix (Important):** "Deactivate Plugin Globally" in the Conflict Checker no longer deactivates every plugin that was switched off in the last step of the check. It now deactivates only the identified plugin, and it also works when your last answer was "fixed" (previously it did nothing in that case). Activating or deactivating plugins from the Plugins screen while Troubleshooting Mode is on now changes only that plugin on the live site, instead of saving your simulated plugin list for everyone.

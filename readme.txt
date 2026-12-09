@@ -3,8 +3,8 @@ Contributors: jhimross
 Tags: debug, troubleshoot, php info, developer, compatibility
 Requires at least: 5.0
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 1.6.1
+Tested up to: 7.2
+Stable tag: 1.6.2
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 Donate link: https://paypal.me/jhimross28
@@ -114,14 +114,24 @@ A: The Conflict Checker automates plugin conflict identification using a binary 
 
 == Screenshots ==
 
-1.  The main Debugger & Troubleshooter dashboard showing all feature sections.
-2.  An expanded view of the Site Information card, showing detailed lists of themes and plugins.
-3.  An example of the admin notice when Troubleshooting Mode is active.
-4.  The Live Debugging section with the log viewer.
-5.  The User Role Simulator feature to switch to other user.
-6.  The PHP Compatibility Checker and Conflict Checker tabs.
+1.  The General Tools tab with the Site Information and Troubleshooting Mode cards.
+2.  Site Information expanded, with WordPress details and the full list of themes and plugins.
+3.  Troubleshooting Mode active: a simulated theme switch and plugin deactivation that only affect your session.
+4.  Live Debugging with the Smart Log Viewer: grouped entries, level and source filters, plugin attribution and an expanded stack trace.
+5.  The User Role Simulator: browsing the admin as an Editor, with "Exit User Simulation" in the admin bar.
+6.  The SMTP / Mail Debugger for sending a test email, below the log viewer.
+7.  The Conflict Checker narrowing down the culprit plugin step by step.
+8.  The PHP Compatibility Checker results for WordPress core, the active theme and active plugins.
+9.  The Performance Profiler: request timeline, query time by plugin, plugin load time and slowest queries.
 
 == Changelog ==
+
+= 1.6.2 - 2026-12-09 =
+* **Compatibility:** Tested up to WordPress 7.2.
+* **Fix:** In Troubleshooting Mode, unchecking a plugin and clicking "Apply Troubleshooting Changes" now simulates deactivating it. Previously the checkboxes in the Conflict Checker tab were sent too, so some plugins stayed active and appeared twice in the session.
+* **Fix:** The Simulate Plugin Deactivation instructions now match how the list works: uncheck a plugin to deactivate it for your session; checked plugins stay active.
+* **Fix:** The main plugin file now declares "Requires at least: 5.0" and "Requires PHP: 7.4", so WordPress blocks activation on unsupported versions and the PHP Compatibility Checker shows the requirement for this plugin.
+* **Screenshots:** Updated for the current interface, including the Smart Log Viewer, SMTP / Mail Debugger, Conflict Checker, PHP Compatibility Checker and Performance Profiler.
 
 = 1.6.1 - 2026-11-20 =
 * **Fix (Important):** "Deactivate Plugin Globally" in the Conflict Checker no longer deactivates every plugin that was switched off in the last step of the check. It now deactivates only the identified plugin, and it also works when your last answer was "fixed" (previously it did nothing in that case). Activating or deactivating plugins from the Plugins screen while Troubleshooting Mode is on now changes only that plugin on the live site, instead of saving your simulated plugin list for everyone.
@@ -210,6 +220,9 @@ A: The Conflict Checker automates plugin conflict identification using a binary 
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.6.2 =
+Confirms compatibility with WordPress 7.2 and fixes Troubleshooting Mode so unchecked plugins are really deactivated for your session. Updated screenshots.
 
 = 1.6.1 =
 Important fix: "Deactivate Plugin Globally" in the Conflict Checker could deactivate other plugins too. Also a more accurate PHP Compatibility Checker with far fewer false warnings, correct database details on SQLite sites, and internal code cleanup.
