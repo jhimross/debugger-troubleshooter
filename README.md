@@ -1,4 +1,4 @@
-# ⚙️ Debugger & Troubleshooter
+# Debugger & Troubleshooter
 
 A powerful, session-based WordPress plugin for safe debugging and comprehensive troubleshooting.
 
@@ -14,7 +14,7 @@ A powerful, session-based WordPress plugin for safe debugging and comprehensive 
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 The "Debugger & Troubleshooter" plugin provides essential, non-disruptive tools for diagnosing and resolving issues on your WordPress site.
 
@@ -45,7 +45,7 @@ The "Debugger & Troubleshooter" plugin provides essential, non-disruptive tools 
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Standard Installation
 
@@ -105,7 +105,7 @@ Open the **Performance** tab and click **Enable Profiler**. For the next 24 hour
 
 ---
 
-## ❓ Frequently Asked Questions
+## Frequently Asked Questions
 
 **Q: How does Troubleshooting Mode work without affecting my live site?**
 A: Troubleshooting Mode uses a browser cookie specific to your session. The plugin uses WordPress filters to redirect core functions (which determine active plugins and themes) to your simulated settings. This process is isolated to your browser.
@@ -127,7 +127,7 @@ A: Troubleshooting Mode manually toggles plugins and themes for testing. The Con
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 1. The General Tools tab with the Site Information and Troubleshooting Mode cards.
 
@@ -167,7 +167,7 @@ A: Troubleshooting Mode manually toggles plugins and themes for testing. The Con
 
 ---
 
-## 🧪 Development
+## Development
 
 Each feature lives in its own class under `includes/` (for example `class-dbgtbl-conflict-checker.php` or `class-dbgtbl-compat-scanner.php`). `debug-troubleshooter.php` only loads them and renders the admin page.
 
