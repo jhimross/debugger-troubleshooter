@@ -129,28 +129,41 @@ A: Troubleshooting Mode manually toggles plugins and themes for testing. The Con
 
 ## 🖼️ Screenshots
 
-1.  The main Debug & Troubleshooter dashboard showing Site Information.
-![screenshot-1](https://github.com/user-attachments/assets/fb8beb25-06f9-4c5d-b19c-094520c95670)
-  
-2. The Troubleshooting Mode section with theme and plugin selection.
-![screenshot-2](https://github.com/user-attachments/assets/f14e61ee-837b-46ff-ae1f-ffadbba2344b)
+1. The General Tools tab with the Site Information and Troubleshooting Mode cards.
 
-3.  An example of the admin notice when Troubleshooting Mode is active.
-![screenshot-3](https://github.com/user-attachments/assets/c64e2e99-8b3b-4d5c-8ee0-3881b74361a1)
+![Screenshot 1: The General Tools tab with the Site Information and Troubleshooting Mode cards.](.wordpress-org/screenshot-1.png)
 
-4.  The Live Debugging section with the log viewer.
-<img width="1918" height="975" alt="screenshot-4" src="https://github.com/user-attachments/assets/18d6ddbc-d487-4c81-a6db-3ba34db3a0ed" />
+2. Site Information expanded, with WordPress details and the full list of themes and plugins.
 
-5. The User Role Simulator.
-<img width="1750" height="279" alt="image" src="https://github.com/user-attachments/assets/aa95b2ed-8987-4a74-aea5-8aa3c94c9262" />
+![Screenshot 2: Site Information expanded, with WordPress details and the full list of themes and plugins.](.wordpress-org/screenshot-2.png)
 
-6. Conflict Checker.
-<img width="1917" height="916" alt="Conflict Checker" src="https://github.com/user-attachments/assets/d6a09be6-17f6-4b08-b490-1d0cb8eac800" />
+3. Troubleshooting Mode active: a simulated theme switch and plugin deactivation that only affect your session.
 
-7. The PHP Compatibility Checker.
-<img width="1902" height="915" alt="PHP Compatibility Checker" src="https://github.com/user-attachments/assets/befdfafd-a43e-42cd-a260-6c13b0b893a2" />
+![Screenshot 3: Troubleshooting Mode active: a simulated theme switch and plugin deactivation that only affect your session.](.wordpress-org/screenshot-3.png)
 
+4. Live Debugging with the Smart Log Viewer: grouped entries, level and source filters, plugin attribution and an expanded stack trace.
 
+![Screenshot 4: Live Debugging with the Smart Log Viewer: grouped entries, level and source filters, plugin attribution and an expanded stack trace.](.wordpress-org/screenshot-4.png)
+
+5. The User Role Simulator: browsing the admin as an Editor, with "Exit User Simulation" in the admin bar.
+
+![Screenshot 5: The User Role Simulator: browsing the admin as an Editor, with "Exit User Simulation" in the admin bar.](.wordpress-org/screenshot-5.png)
+
+6. The SMTP / Mail Debugger for sending a test email, below the log viewer.
+
+![Screenshot 6: The SMTP / Mail Debugger for sending a test email, below the log viewer.](.wordpress-org/screenshot-6.png)
+
+7. The Conflict Checker narrowing down the culprit plugin step by step.
+
+![Screenshot 7: The Conflict Checker narrowing down the culprit plugin step by step.](.wordpress-org/screenshot-7.png)
+
+8. The PHP Compatibility Checker results for WordPress core, the active theme and active plugins.
+
+![Screenshot 8: The PHP Compatibility Checker results for WordPress core, the active theme and active plugins.](.wordpress-org/screenshot-8.png)
+
+9. The Performance Profiler: request timeline, query time by plugin, plugin load time and slowest queries.
+
+![Screenshot 9: The Performance Profiler: request timeline, query time by plugin, plugin load time and slowest queries.](.wordpress-org/screenshot-9.png)
 
 ---
 
@@ -165,7 +178,7 @@ wp eval-file wp-content/plugins/debugger-troubleshooter/tests/run.php
 # WordPress Studio: studio wp eval-file wp-content/plugins/debugger-troubleshooter/tests/run.php
 ```
 
-The `tests/` folder is listed in `.distignore` and is not part of the WordPress.org release.
+The `tests/` folder is not part of the WordPress.org release.
 
 ## Changelog
 
